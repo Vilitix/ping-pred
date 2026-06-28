@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+env/
+
+# Data files (large, auto-generated)
+data/raw/
+data/processed/
+data/predictions/
+
+# API keys & secrets
+**/config.py
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Temporary / test scripts
+tmp/
+scratch/
